@@ -44,6 +44,23 @@
             align-items: center;
         }
 
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .nav-link {
+            color: var(--dark-text);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--primary-green);
+        }
+
         .brand-logo {
             font-size: 1.5rem;
             font-weight: 700;
@@ -90,42 +107,6 @@
             font-size: 1.2rem;
             margin-bottom: 2rem;
             opacity: 0.95;
-        }
-
-        .definition-section {
-            background-color: var(--light-bg);
-            padding: 3rem 1.5rem;
-            border-bottom: 1px solid #e0e0e0;
-        }
-
-        .definition-container {
-            max-width: 900px;
-            margin: 0 auto;
-            text-align: center;
-        }
-
-        .definition-box {
-            background: var(--white);
-            border-left: 5px solid var(--primary-green);
-            padding: 1.5rem 2rem;
-            margin-top: 1rem;
-            border-radius: 4px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-            text-align: left;
-        }
-
-        .definition-box p {
-            font-style: italic;
-            font-size: 1.1rem;
-            color: #444;
-        }
-
-        .definition-box .source {
-            margin-top: 0.75rem;
-            font-style: normal;
-            font-weight: 600;
-            color: var(--primary-green);
-            font-size: 0.95rem;
         }
 
         .services {
@@ -208,7 +189,7 @@
 
         iframe {
             width: 100%;
-            height: 700px;
+            height: 1567px;
             border: none;
         }
 
@@ -234,10 +215,13 @@
 
     <header>
         <div class="nav-container">
-            <a href="#" class="brand-logo">
-    <img src="images/Logo-30.png" alt="WestMass Homes" style="height: 40px; width: auto; display: block;">
-</a>
-            <a href="#contact" class="btn-primary">Request a Visit</a>
+            <a href="index.html" class="brand-logo">
+                <img src="images/Logo-30.png" alt="WestMass Homes" style="height: 40px; width: auto; display: block;">
+            </a>
+            <nav class="nav-links">
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="#contact" class="btn-primary">Request a Visit</a>
+            </nav>
         </div>
     </header>
 
@@ -246,17 +230,6 @@
             <h1>Professional Property Stewardship & Home Watch Services</h1>
             <p>Reliable, professional property stewardship and home watch services for second homes and unoccupied properties across Western Massachusetts and the Berkshires.</p>
             <a href="#contact" class="btn-primary" style="font-size: 1.1rem; padding: 0.8rem 1.8rem;">Schedule an Inspection</a>
-        </div>
-    </section>
-
-    <!-- Definition Section -->
-    <section class="definition-section">
-        <div class="definition-container">
-            <h2 style="color: var(--primary-green); font-size: 1.5rem;">What is Home Watch?</h2>
-            <div class="definition-box">
-                <p>"Home Watch is a visual observation of a home or property, looking for obvious issues."</p>
-                <div class="source">— National Home Watch Association (NHWA) Definition</div>
-            </div>
         </div>
     </section>
 
@@ -312,7 +285,6 @@
             <p>Fill out the form below to discuss your property needs or schedule an initial walk-through.</p>
             
             <div class="form-wrapper">
-                <!-- Replace the src URL below with your embedded Google Form link -->
                 <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScwus-7pkUMG7savKkV69tlnxe2-I47TKebehnstDs-VV9Tzw/viewform?embedded=true" width="640" height="1567" frameborder="0" marginheight="0" marginwidth="0" loading="lazy">Loading form…</iframe>
             </div>
         </div>
